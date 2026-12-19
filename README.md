@@ -1,4 +1,4 @@
-\# Snake Game in Python
+# Snake Game in Python
 
 
 
@@ -6,53 +6,53 @@ A classic Snake Game built with Python and Pygame.
 
 
 
-\## Features
+## Features
 
-\- Smooth snake movement
+- Smooth snake movement
 
-\- Score tracking
+- Score tracking
 
-\- Game over screen
+- Game over screen
 
-\- Restart option
-
-
-
-\## Controls
-
-\- Arrow Keys - Move the snake
-
-\- Eat the food to grow longer and increase score
-
-\- Avoid hitting walls and yourself
+- Restart option
 
 
 
-\## How to Run
+## Controls
+
+- Arrow Keys - Move the snake
+
+- Eat the food to grow longer and increase score
+
+- Avoid hitting walls and yourself
 
 
 
-1\. Install Pygame
+## How to Run
+
+
+
+1. Install Pygame
 
 pip install pygame
 
 
 
-2\. Run the game
+2. Run the game
 
 python snakegame.py
 
 
 
-\## Tech Used
+## Tech Used
 
-\- Python
+- Python
 
-\- Pygame
+- Pygame
 
 
 
-\## Author
+## Author
 
 Sail Mehdi
 
